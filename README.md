@@ -1,6 +1,6 @@
 # Manajemen Tugas Kuliah
 
-> Aplikasi web pengelolaan daftar tugas kuliah berbasis **TypeScript** dan **Vite** dengan antarmuka **Neo-Brutalism** yang tegas, rapi, dan responsif untuk mahasiswa.
+> Aplikasi web pengelolaan daftar tugas kuliah berbasis **TypeScript** dan **Vite** dengan antarmuka **Neo-Brutalism** yang tegas, rapi, dan responsif untuk para mahasiswa .
 
 | Informasi | Tautan / Detail |
 | :--- | :--- |
